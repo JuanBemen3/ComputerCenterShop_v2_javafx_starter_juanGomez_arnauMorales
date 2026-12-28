@@ -11,21 +11,24 @@ import javax.persistence.PostLoad;
 import javax.persistence.Table;
 import javax.persistence.Transient;
 
-// TODO RA3-ISSUE-04: completar @Entity, @Table i anotacions de mapatge ORM.
+@Entity
+@Table(name = "products")
 public class Product {
-	// TODO RA3-ISSUE-04: indicar @Id i estrategia de generacio.
+	@Id
+	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	private int id;
-	// TODO RA3-ISSUE-04: mapar columna de nom.
+	@Column(name = "name", nullable = false, unique = true, length = 80)
     private String name;
-	// TODO RA3-ISSUE-04: decidir si el preu public es persistent o transitori.
+	@Transient
     private Amount publicPrice;
-	// TODO RA3-ISSUE-04: mapar Amount com objecte valor incrustat.
+	@Embedded
+	@AttributeOverride(name = "value", column = @Column(name = "wholesaler_price", nullable = false))
     private Amount wholesalerPrice;
-	// TODO RA3-ISSUE-04: mapar disponibilitat.
+	@Column(name = "available", nullable = false)
     private boolean available;
-	// TODO RA3-ISSUE-04: mapar estoc.
+	@Column(name = "stock", nullable = false)
     private int stock;
-	// TODO RA3-ISSUE-04: aquest comptador no ha de persistir com a columna.
+	
     private static int totalProducts;
     
     public final static double EXPIRATION_RATE=0.60;
