@@ -61,6 +61,24 @@ La connexió a MySQL funciona correctament. La connexió
 amb Hibernate es comprovarà després de completar les
 issues 03 a 06.
 
+## RA3-ISSUE-03 - Registrar entitats ORM
+
+Hem afegit els mappings de les entitats següents
+al fitxer `hibernate.cfg.xml`:
+
+- Product
+- ProductHistory
+- Client
+- Employee
+- Sale
+
+Hem executat `mvn compile` amb Java 25 i Maven 3.10.3.
+
+Resultat: BUILD SUCCESS.
+
+La compilació és correcta. La prova integrada amb
+Hibernate queda pendent de completar les issues 04 a 06.
+
 ## Issues vinculats al codi pendent
 
 | Issue | Fitxer principal |
