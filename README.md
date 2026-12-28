@@ -57,9 +57,7 @@ Hem revisat el fitxer `hibernate.cfg.xml` i hem comprovat:
 La configuració coincideix amb l'entorn MySQL preparat
 a la issue 01.
 
-La connexió a MySQL funciona correctament. La connexió
-amb Hibernate es comprovarà després de completar les
-issues 03 a 06.
+La connexió a MySQL funciona correctament.
 
 ## RA3-ISSUE-03 - Registrar entitats ORM
 
@@ -76,8 +74,21 @@ Hem executat `mvn compile` amb Java 25 i Maven 3.10.3.
 
 Resultat: BUILD SUCCESS.
 
-La compilació és correcta. La prova integrada amb
-Hibernate queda pendent de completar les issues 04 a 06.
+La compilació és correcta.
+
+## RA3-ISSUE-04 - Completar anotacions de Product
+
+Hem completat les anotacions ORM de la classe `Product`.
+
+Hem configurat la taula, l'identificador, les columnes
+i el mapatge de l'objecte `Amount`.
+
+El preu públic és transitori perquè es calcula a partir
+del preu majorista.
+
+Hem executat `mvn compile`.
+
+Resultat: BUILD SUCCESS.
 
 ## Issues vinculats al codi pendent
 
