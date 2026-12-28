@@ -12,6 +12,11 @@
         <property name="hibernate.format_sql">true</property>
 
         <!-- TODO RA3-ISSUE-03: registrar les entitats ORM necessaries. -->
+        <mapping class="model.Product"/>
+        <mapping class="model.ProductHistory"/>
+        <mapping class="model.Client"/>
+        <mapping class="model.Employee"/>
+        <mapping class="model.Sale"/>
         <!-- Exemple esperat quan l'issue estigui resolt:
         <mapping class="model.Product"/>
         <mapping class="model.ProductHistory"/>
